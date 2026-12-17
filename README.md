@@ -15,8 +15,8 @@ Insert the lid through the notches in the holder and slide it; a small bump hold
 | `battery_lid.stl` / `.step` | 蓋 / lid | 17.1 × 62.4 × 10.5 |
 | `battery_holder.stl` / `.step` | 受け（キーボードのケースから、蓋に要る形だけを切り出した枠）/ holder | 25.1 × 68.0 × 2.8 |
 
-STL は刷る向きで置いてあります。STEP は自分の設計に組み込むときに使ってください。
-The STL files are already in print orientation. Use the STEP files to build the mechanism into your own design.
+STEP は自分の設計に組み込むときに使ってください。
+Use the STEP files to build the mechanism into your own design.
 
 ## 刷り方 / Printing
 
