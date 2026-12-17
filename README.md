@@ -27,7 +27,7 @@ Use the STEP files to build the mechanism into your own design.
 ## 注意 / Notes
 
 - 現状のまま提供します。使うのは自己責任でお願いします。
-- この蓋はリチウムポリマー電池を入れる所に使っています。電池の扱いは、電池のメーカーの注意に従ってください。
+- この蓋は単四電池を入れる所に使っています。電池の扱いは、電池のメーカーの注意に従ってください。
 - Provided as is, without warranty. Use at your own risk.
 - In the keyboard, this lid covers a LiPo battery. Follow the battery maker's safety instructions.
 
