@@ -20,6 +20,8 @@ Use the STEP files to build the mechanism into your own design.
 
 ## 刷り方 / Printing
 
+- 蓋は、外の面（キーボードの裏に出る平らな面）をビルドプレートに置いて刷ってください。STL はこの向きで置いてあります。
+- Print the lid with its outer face (the flat face on the underside of the keyboard) on the build plate. The STL is already in this orientation.
 - 作者は Bambu Lab A1 mini と PLA で刷って使っています。
 - 刷り方や材料によって、はまり具合や強さが変わります。
 - Printed by the author on a Bambu Lab A1 mini in PLA. Fit and strength depend on your printer and material.
