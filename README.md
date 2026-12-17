@@ -1,9 +1,9 @@
 # TYPNIR44 battery lid
 
-自作の分割キーボード TYPNIR44 の、電池の蓋の仕組みだけを切り出したものです。
+自作の分割キーボード TYPNIR44 の、単四電池（1 本）の蓋の仕組みだけを切り出したものです。
 蓋を受けの切り欠きから差し込み、すべらせると、小さな出っ張りで止まります。
 
-The battery lid mechanism from TYPNIR44, a DIY split keyboard, as a standalone piece.
+The AAA battery lid mechanism (one cell) from TYPNIR44, a DIY split keyboard, as a standalone piece.
 Insert the lid through the notches in the holder and slide it; a small bump holds it closed.
 
 ![assembled](img/assembled.png)
@@ -29,7 +29,7 @@ Use the STEP files to build the mechanism into your own design.
 - 現状のまま提供します。使うのは自己責任でお願いします。
 - この蓋は単四電池を入れる所に使っています。電池の扱いは、電池のメーカーの注意に従ってください。
 - Provided as is, without warranty. Use at your own risk.
-- In the keyboard, this lid covers a LiPo battery. Follow the battery maker's safety instructions.
+- In the keyboard, this lid covers one AAA cell. Follow the battery maker's instructions.
 
 ## 作り方 / How it was made
 
